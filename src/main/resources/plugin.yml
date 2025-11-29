@@ -1,0 +1,27 @@
+name: simplewarps
+version: '1.0'
+main: com.tommustbe12.simplewarps.Simplewarps
+api-version: '1.20'
+authors: [ TomMustBe12 ]
+website: https://tommustbe12.com/
+
+commands:
+  warp:
+    description: Warp to a location or open warp GUI
+    usage: /warp [name]
+  setwarp:
+    description: Create a warp at your location
+    usage: /setwarp <name>
+  delwarp:
+    description: Delete a warp
+    usage: /delwarp <name>
+
+permissions:
+  simplewarps.use:
+    default: true
+  simplewarps.set:
+    default: op
+  simplewarps.delete:
+    default: op
+  simplewarps.toggle:
+    default: true
